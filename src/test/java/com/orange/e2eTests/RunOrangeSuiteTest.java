@@ -11,7 +11,7 @@ import static io.cucumber.junit.CucumberOptions.SnippetType.CAMELCASE;
 		features = {"src/spc/features"},
 		plugin = {"pretty","html:target/report/cucumber-report.html", "json:target/rapport/cucumber.json"},
 		//glue = {"src/test/java/com/automation/e2eTests/step_difinitions"},
-		tags = ("@login_validCredential"),
+		tags = ("@Add_User"),
 		monochrome = true,
 		snippets = CAMELCASE		
 		)
